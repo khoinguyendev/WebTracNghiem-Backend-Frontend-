@@ -1,0 +1,33 @@
+# dependencies
+node_modules
+**/node_modules
+
+# compiled output (NestJS build)
+dist
+build
+
+
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# test / coverage
+test
+coverage
+*.spec.ts
+
+# editor / OS files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# git
+.git
+.gitignore
+
+# misc
+*.tgz
